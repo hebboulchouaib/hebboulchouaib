@@ -2,8 +2,8 @@
 <rect width="400" height="174" rx="6" fill="#08080a"/>
 <rect x="0.5" y="0.5" width="399" height="173" rx="6" fill="none" stroke="#2a2a2e"/>
 <text x="24" y="36" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2.5" fill="#b04545">MOST USED LANGUAGES</text>
-<rect x="24.0" y="52" width="317.6" height="8" rx="2" fill="#b04545"/>
-<rect x="343.6" y="52" width="8.1" height="8" rx="2" fill="#8c3636"/>
+<rect x="24.0" y="52" width="317.4" height="8" rx="2" fill="#b04545"/>
+<rect x="343.4" y="52" width="8.3" height="8" rx="2" fill="#8c3636"/>
 <rect x="353.7" y="52" width="5.3" height="8" rx="2" fill="#e8e4df"/>
 <rect x="361.0" y="52" width="3.9" height="8" rx="2" fill="#9a958f"/>
 <rect x="366.9" y="52" width="2.8" height="8" rx="2" fill="#6b4040"/>
