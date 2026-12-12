@@ -2,22 +2,22 @@
 <rect width="400" height="174" rx="6" fill="#08080a"/>
 <rect x="0.5" y="0.5" width="399" height="173" rx="6" fill="none" stroke="#2a2a2e"/>
 <text x="24" y="36" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2.5" fill="#b04545">MOST USED LANGUAGES</text>
-<rect x="24.0" y="52" width="317.4" height="8" rx="2" fill="#b04545"/>
-<rect x="343.4" y="52" width="8.3" height="8" rx="2" fill="#8c3636"/>
-<rect x="353.7" y="52" width="5.3" height="8" rx="2" fill="#e8e4df"/>
-<rect x="361.0" y="52" width="3.9" height="8" rx="2" fill="#9a958f"/>
-<rect x="366.9" y="52" width="2.8" height="8" rx="2" fill="#6b4040"/>
-<rect x="371.7" y="52" width="2.3" height="8" rx="2" fill="#5a5650"/>
+<rect x="24.0" y="52" width="313.0" height="8" rx="2" fill="#b04545"/>
+<rect x="339.0" y="52" width="9.2" height="8" rx="2" fill="#8c3636"/>
+<rect x="350.1" y="52" width="6.3" height="8" rx="2" fill="#e8e4df"/>
+<rect x="358.5" y="52" width="5.2" height="8" rx="2" fill="#9a958f"/>
+<rect x="365.7" y="52" width="3.7" height="8" rx="2" fill="#6b4040"/>
+<rect x="371.3" y="52" width="2.7" height="8" rx="2" fill="#5a5650"/>
 <circle cx="28" cy="88" r="4" fill="#b04545"/>
-<text x="40" y="92" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">C <tspan fill="#e8e4df">90.8%</tspan></text>
+<text x="40" y="92" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">C <tspan fill="#e8e4df">89.5%</tspan></text>
 <circle cx="208" cy="88" r="4" fill="#8c3636"/>
-<text x="220" y="92" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">JavaScript <tspan fill="#e8e4df">2.9%</tspan></text>
+<text x="220" y="92" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">JavaScript <tspan fill="#e8e4df">3.2%</tspan></text>
 <circle cx="28" cy="114" r="4" fill="#e8e4df"/>
-<text x="40" y="118" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">Java <tspan fill="#e8e4df">2.1%</tspan></text>
+<text x="40" y="118" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">CSS <tspan fill="#e8e4df">2.4%</tspan></text>
 <circle cx="208" cy="114" r="4" fill="#9a958f"/>
-<text x="220" y="118" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">CSS <tspan fill="#e8e4df">1.7%</tspan></text>
+<text x="220" y="118" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">Java <tspan fill="#e8e4df">2.0%</tspan></text>
 <circle cx="28" cy="140" r="4" fill="#6b4040"/>
-<text x="40" y="144" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">CMake <tspan fill="#e8e4df">1.4%</tspan></text>
+<text x="40" y="144" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">HTML <tspan fill="#e8e4df">1.6%</tspan></text>
 <circle cx="208" cy="140" r="4" fill="#5a5650"/>
-<text x="220" y="144" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">C++ <tspan fill="#e8e4df">1.2%</tspan></text>
+<text x="220" y="144" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a958f">CMake <tspan fill="#e8e4df">1.3%</tspan></text>
 </svg>
